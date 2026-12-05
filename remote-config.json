@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 4,
-  "publishedAt": "2026-12-05T04:08:23.436Z",
+  "version": 5,
+  "publishedAt": "2026-12-05T04:08:54.004Z",
   "groups": [],
   "conditions": [
     {
@@ -48,44 +48,10 @@
     {
       "key": "forceUpdate",
       "type": "string",
-      "default": "2.0.0",
+      "default": "1.0.0",
       "description": "",
       "groupId": null,
       "overrides": []
-    },
-    {
-      "key": "deviceSecurity",
-      "type": "json",
-      "default": {
-        "rooted": "report",
-        "hooked": "report",
-        "debugged": "report",
-        "emulator": "report",
-        "tampered": "report",
-        "vpn": "report",
-        "proxy": "report",
-        "sniffer": "report"
-      },
-      "description": "",
-      "groupId": null,
-      "overrides": []
-    },
-    {
-      "key": "inReview",
-      "type": "string",
-      "default": "1.9.9",
-      "description": "",
-      "groupId": null,
-      "overrides": [
-        {
-          "conditionId": "ios_users",
-          "value": "1.9.9"
-        },
-        {
-          "conditionId": "condition_ecf181cf",
-          "value": "1.9.9"
-        }
-      ]
     }
   ]
 }
